@@ -1,11 +1,25 @@
 {
   "manifest": {
+    "builtins": {
+      "com_github_llamalad7_mixinextras": "0.5.5",
+      "fabricloader": "0.20.1",
+      "mixinextras": "0.5.5"
+    },
     "format": 1,
     "java": 25,
     "loader": "0.20.1",
-    "lol": false,
+    "lol": true,
     "minecraft": "26.4.1",
     "mods": [
+      {
+        "hash": "6939aea85bd6d643737c1b301359e8db23e561f8d76e225ff3e7d5673cbdcf52d5c6e16c9866a516203eef77685aed28d19ac172cab640022ab3bad017ce640c",
+        "id": "dynamic_fps",
+        "name": "Dynamic FPS",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/OmooUgIq/dynamic-fps-3.11.11%2Bminecraft-26.4.0-fabric.jar",
+        "version": "3.11.11"
+      },
       {
         "hash": "376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4",
         "id": "fabric-api",
@@ -16,6 +30,15 @@
         "version": "0.170.1+26.4.1"
       },
       {
+        "hash": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+        "id": "fabric-language-kotlin",
+        "name": "Fabric Language Kotlin",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+        "version": "1.14.4+kotlin.2.5.0"
+      },
+      {
         "hash": "c3bfcaf23c4f3e8290240b0acdc76837b8bba01bcb4c44dbd00f95bce62d68c58e8ea09e843fa6cc63d59146076f859d4b7cd6ae8e14db7f5810bf1bf1a5fe59",
         "id": "fallingtree",
         "name": "FallingTree",
@@ -23,9 +46,54 @@
         "role": "default",
         "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/PSRv4vFM/FallingTree-26.4.1-25.jar",
         "version": "25"
+      },
+      {
+        "hash": "3b5e22f800751527dc4aec523b63cee8f227de561f191b639a82fc82439a53e3a6bfc3be9388c811511076c61744489e3c9d273c5c954f4ee3c70c81d5c0e0a2",
+        "id": "iris",
+        "name": "Iris",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar",
+        "version": "1.12.5+mc26.4.1"
+      },
+      {
+        "hash": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a",
+        "id": "lithium",
+        "name": "Lithium",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar",
+        "version": "0.27.1+mc26.4"
+      },
+      {
+        "hash": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+        "id": "sodium",
+        "name": "Sodium",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+        "version": "0.9.4+mc26.4"
+      },
+      {
+        "hash": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675",
+        "id": "yet_another_config_lib_v3",
+        "name": "YetAnotherConfigLib",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/f3Fh91cl/yet_another_config_lib_v3-3.9.12%2B26.4-fabric.jar",
+        "version": "3.9.12+26.4-fabric"
+      },
+      {
+        "hash": "ea3ef90531cbe1acbc9e922d3d62ab77e9c80b4315c1e84cd10a237282f5437d217e5e3141a8501ed2b3e483cc7e93f22589b952a300d1658557e2c959879c4a",
+        "id": "zoomify",
+        "name": "Zoomify",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/4zz5dAAC/zoomify-2.17.2%2Bmc26.4-universal.jar",
+        "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 1
+    "revision": 2
   },
-  "signature": "9c2496ebe979bd678a015629342e82afde022450c4538c0148f50cfa711a2960731a427a33d2cff11c05a72051fdce240e7077ce5d1f2d0dc511d262d22b6f07"
+  "signature": "a73729d337c56fa1c984949227ee474f7efe81c0e97207656be55a79be1ae9a787a6a474b7ff28a708ff79d6585ba15f26ecb0a6db515b4a091f47da01e9d006"
 }
