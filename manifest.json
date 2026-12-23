@@ -1,0 +1,31 @@
+{
+  "manifest": {
+    "format": 1,
+    "java": 25,
+    "loader": "0.20.1",
+    "lol": false,
+    "minecraft": "26.4.1",
+    "mods": [
+      {
+        "hash": "376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4",
+        "id": "fabric-api",
+        "name": "Fabric API",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1%2B26.4.1.jar",
+        "version": "0.170.1+26.4.1"
+      },
+      {
+        "hash": "c3bfcaf23c4f3e8290240b0acdc76837b8bba01bcb4c44dbd00f95bce62d68c58e8ea09e843fa6cc63d59146076f859d4b7cd6ae8e14db7f5810bf1bf1a5fe59",
+        "id": "fallingtree",
+        "name": "FallingTree",
+        "origin": "server",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/PSRv4vFM/FallingTree-26.4.1-25.jar",
+        "version": "25"
+      }
+    ],
+    "revision": 1
+  },
+  "signature": "9c2496ebe979bd678a015629342e82afde022450c4538c0148f50cfa711a2960731a427a33d2cff11c05a72051fdce240e7077ce5d1f2d0dc511d262d22b6f07"
+}
