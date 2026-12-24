@@ -43,7 +43,7 @@
         "id": "fallingtree",
         "name": "FallingTree",
         "origin": "server",
-        "role": "default",
+        "role": "required",
         "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/PSRv4vFM/FallingTree-26.4.1-25.jar",
         "version": "25"
       },
@@ -93,7 +93,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 2
+    "revision": 3
   },
-  "signature": "a73729d337c56fa1c984949227ee474f7efe81c0e97207656be55a79be1ae9a787a6a474b7ff28a708ff79d6585ba15f26ecb0a6db515b4a091f47da01e9d006"
+  "signature": "326fdfdb3a3121eb6192d8d05fa5b7ec09d2e470cfb0a76bc5ea51f66306c54c7fb5350f86ac139d16ba5794be515da68799a59f4644bb7b146091930137480d"
 }
