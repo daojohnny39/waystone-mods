@@ -57,6 +57,15 @@
         "version": "1.12.5+mc26.4.1"
       },
       {
+        "hash": "19d926399b032eaf48128f0ab16361465d4c7b8374dabd1a3beeaed115c684b9b5580f0f31cc7777a96039ebafdc8d1c183c9560223317b60a3fc439b4b44d5e",
+        "id": "jade",
+        "name": "Jade",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/cyoM09gp/Jade-mc26.4-Fabric-26.4.3.jar",
+        "version": "26.4.3+fabric"
+      },
+      {
         "hash": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a",
         "id": "lithium",
         "name": "Lithium",
@@ -93,7 +102,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 4
+    "revision": 5
   },
-  "signature": "e1786a28324a1bfafe09571269b046a99416d261a0239aff715522ea4112fe381c63cba08248e62efb7b379579ec13c36a6ec687ab5485877b8865a7b61c6b0e"
+  "signature": "600d0667ed1d9c93674948a849ffb3034759dfcf0da31530f0609f72642f9103dbf21ad4a7cd9f7c6deebf98850b18247561b3df3a47b38d10e6e57e11367502"
 }
