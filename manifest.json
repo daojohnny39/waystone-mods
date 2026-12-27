@@ -16,7 +16,7 @@
         "id": "distanthorizons",
         "name": "Distant Horizons",
         "origin": "server",
-        "role": "required",
+        "role": "default",
         "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/uKIztHql/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar",
         "version": "3.5.0"
       },
@@ -120,7 +120,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 8
+    "revision": 9
   },
-  "signature": "ca2297804071f7c1c657288d384d6f4fae0adf187282d93dd9e4fabd28166901b06ab8df75b5fdcb70af910187156d24f66dc738d328a4ca9ddb5e2bd0403a00"
+  "signature": "be800303ad62799683e10184823a0522c37fcd93f8a1c49e4ab5cdf511d8f92f0d3b631b84e45260db876af13ecc834b7676435a0332a559517c02d5019a180a"
 }
