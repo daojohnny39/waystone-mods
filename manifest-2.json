@@ -15,8 +15,8 @@
         "hash": "fe151143d55f54774a913a6cbd767de0c15cf520a4f2204041c68f856cd2a147fe65a4e9155f1b56865811eba1ef0707b6883ae89a8550076e77ef38de865586",
         "id": "distanthorizons",
         "name": "Distant Horizons",
-        "origin": "lol",
-        "role": "default",
+        "origin": "server",
+        "role": "required",
         "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/uKIztHql/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar",
         "version": "3.5.0"
       },
@@ -136,7 +136,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 7
+    "revision": 8
   },
-  "signature": "a65d69798c0bc2c36af6ae27b3c62d9ab47b33abb5a9fe81fcda87e93535b2654b9a6aeb3e252ef2be94777ce6cc44ac2d315608084557b4ca5f8ad70ac95d0f"
+  "signature": "d705eecaba1e7f8d50532e80f4f867a13ecc5366108d262bd3797f49618d6064ee6c150e7ac6923c85229649ecfbf8e1f0180f39587342c79b4a0c4d131cd10b"
 }
