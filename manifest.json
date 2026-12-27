@@ -12,6 +12,15 @@
     "minecraft": "26.4.1",
     "mods": [
       {
+        "hash": "fe151143d55f54774a913a6cbd767de0c15cf520a4f2204041c68f856cd2a147fe65a4e9155f1b56865811eba1ef0707b6883ae89a8550076e77ef38de865586",
+        "id": "distanthorizons",
+        "name": "Distant Horizons",
+        "origin": "lol",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/uKIztHql/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar",
+        "version": "3.5.0"
+      },
+      {
         "hash": "6939aea85bd6d643737c1b301359e8db23e561f8d76e225ff3e7d5673cbdcf52d5c6e16c9866a516203eef77685aed28d19ac172cab640022ab3bad017ce640c",
         "id": "dynamic_fps",
         "name": "Dynamic FPS",
@@ -111,7 +120,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 6
+    "revision": 7
   },
-  "signature": "d8107d2408301a760b9e71050c6a015311eb6fa4a4c31ed098d0dd560a388574d60a0b4cfc73f23a65994a140be58534daa0f0ed3feacb656fb1ae81f5e1ac0b"
+  "signature": "87d8f991ad34936b5d9a6671b11a572442ae790b471f978131eb58539b9c27a6f02648ae42a876abbe1d4844f682f1536baa1bd61477efed2f1a29b1be0c1800"
 }
