@@ -84,12 +84,29 @@
         "version": "0.9.4+mc26.4"
       },
       {
-        "hash": "d6f74617e1038c52b5602f67e123fdf2d0a315c79044cc33078697d9fbf06d63efc1301b328c5c51170266b58ca4b139255b7c0d5a93abc461d2a28f23f6ffab",
+        "hash": "45282129829c285311c92323d4c76b59f3dacc620639ce9354bdc9f3d95d5d1a18fbcb893708601651024a8bd4117091770aa2352fdb1d38a831ae343f20adb8",
+        "id": "unified-xaero-worldmap",
+        "name": "Unified Xaero Worldmap",
+        "origin": "waystone",
+        "role": "required",
+        "version": "2.2.1"
+      },
+      {
+        "hash": "87eb3e897935e9d63a517dfdb7e95e644e534e0f9c4e64f61ae5b028bdfa7234d7863e3b48b53223e2831cf48be96f22c8a9f5129ae5bae3551d587d4384fdc2",
         "id": "waystone_gate",
         "name": "Waystone Gate",
         "origin": "waystone",
         "role": "required",
-        "version": "1.0.0"
+        "version": "1.0.1"
+      },
+      {
+        "hash": "b1962ad227bedc3249bd0cf536f5b22f020a80eb8af15a7e2ed81a98842484723d93a78aab115a9d3933a01e683bcf7896e30f8a4e9b0a898228e08b2de32378",
+        "id": "xaeroworldmap",
+        "name": "Xaero's World Map",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/b2k8JmOb/xaeroworldmap-fabric-26.4-1.47.5.jar",
+        "version": "1.47.5"
       },
       {
         "hash": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675",
@@ -110,7 +127,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 5
+    "revision": 6
   },
-  "signature": "0334ad27e3542a30ae32f1d2b4b08ac17b782fff33ad592dbb90d33be85735eca55d565ca691c4dc0eb5b57bc323b7d0ce465575c3fe1a55be0a29a82282f70a"
+  "signature": "eb2feb2fc4e8d9bc84fe91faf6ee7fda2b0c0c6810c682a71071533c2c309d864da97ae281d8d9536ead16dec119f6ce2ad2d0f7a9a61058493ea38fa03c2d02"
 }

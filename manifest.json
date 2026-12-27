@@ -84,6 +84,15 @@
         "version": "0.9.4+mc26.4"
       },
       {
+        "hash": "b1962ad227bedc3249bd0cf536f5b22f020a80eb8af15a7e2ed81a98842484723d93a78aab115a9d3933a01e683bcf7896e30f8a4e9b0a898228e08b2de32378",
+        "id": "xaeroworldmap",
+        "name": "Xaero's World Map",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/b2k8JmOb/xaeroworldmap-fabric-26.4-1.47.5.jar",
+        "version": "1.47.5"
+      },
+      {
         "hash": "f2e93bae197fcdc392d6a1f85e72b1d99f95292931cd453c1194e177330f74423f38e19b8440c9dfcf344402517612c7ba462542ddbfe29cb3026a7e1b423675",
         "id": "yet_another_config_lib_v3",
         "name": "YetAnotherConfigLib",
@@ -102,7 +111,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 5
+    "revision": 6
   },
-  "signature": "600d0667ed1d9c93674948a849ffb3034759dfcf0da31530f0609f72642f9103dbf21ad4a7cd9f7c6deebf98850b18247561b3df3a47b38d10e6e57e11367502"
+  "signature": "d8107d2408301a760b9e71050c6a015311eb6fa4a4c31ed098d0dd560a388574d60a0b4cfc73f23a65994a140be58534daa0f0ed3feacb656fb1ae81f5e1ac0b"
 }
