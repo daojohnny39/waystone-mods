@@ -93,6 +93,15 @@
         "version": "0.9.4+mc26.4"
       },
       {
+        "hash": "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65",
+        "id": "xaerominimap",
+        "name": "Xaero's Minimap",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/RtnsXSIr/xaerominimap-fabric-26.4-26.6.4.jar",
+        "version": "26.6.4"
+      },
+      {
         "hash": "b1962ad227bedc3249bd0cf536f5b22f020a80eb8af15a7e2ed81a98842484723d93a78aab115a9d3933a01e683bcf7896e30f8a4e9b0a898228e08b2de32378",
         "id": "xaeroworldmap",
         "name": "Xaero's World Map",
@@ -120,7 +129,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 9
+    "revision": 10
   },
-  "signature": "be800303ad62799683e10184823a0522c37fcd93f8a1c49e4ab5cdf511d8f92f0d3b631b84e45260db876af13ecc834b7676435a0332a559517c02d5019a180a"
+  "signature": "cb6bbf8850aa05abf48c18fa6e45bd62ae3f0039cb833f75494a090bca87fd68d82f42909ce73843d54a24f87948d1239ace79b13ed1ea7d82892213ffda8308"
 }
