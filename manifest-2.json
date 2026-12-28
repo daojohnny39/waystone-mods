@@ -109,6 +109,14 @@
         "version": "1.0.1"
       },
       {
+        "hash": "866490b7ab5e6859d23f65082275a83afa7544dee36bfec1a6c350f8b30604fa5d2c6040e76358de095d22a5610e9427f8db39c2eb11571cde5f085671b72675",
+        "id": "waystone_mobcap",
+        "name": "Waystone 3D Mob Cap",
+        "origin": "waystone",
+        "role": "required",
+        "version": "1.0.0"
+      },
+      {
         "hash": "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65",
         "id": "xaerominimap",
         "name": "Xaero's Minimap",
@@ -145,7 +153,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 10
+    "revision": 11
   },
-  "signature": "6648210cff86469aaf648621bfe3103890057355296654e4acccf66a03c7921f881bb0a568c5f29059b5f6c147b631be8019d3f39107b2fa5fbe80bdc16df607"
+  "signature": "be93a77f7b2105879c46b735e043594e342072d04e719a52d2e6ee39eba0054915ac3621bea54871831110c1426f57ee59f39badc584868f05a943c61f4c3500"
 }
