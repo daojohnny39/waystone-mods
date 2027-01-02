@@ -12,6 +12,15 @@
     "minecraft": "26.4.1",
     "mods": [
       {
+        "hash": "c224d074110110e29b5b0b5f992f6df90e7e3864ad97d9dc209c119cd35525eb53680a5f4bffafc3760091c187fc06b266dfae84951259a77d612b146d4cfd5c",
+        "id": "cicada",
+        "name": "CICADA",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/IwCkru1D/versions/EkSNXhIQ/cicada-lib-0.15.4%2B26.4.1.jar",
+        "version": "0.15.4+26.4.1"
+      },
+      {
         "hash": "fe151143d55f54774a913a6cbd767de0c15cf520a4f2204041c68f856cd2a147fe65a4e9155f1b56865811eba1ef0707b6883ae89a8550076e77ef38de865586",
         "id": "distanthorizons",
         "name": "Distant Horizons",
@@ -19,6 +28,15 @@
         "role": "default",
         "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/uKIztHql/DistantHorizons-3.5.0-26.4.1-fabric-neoforge.jar",
         "version": "3.5.0"
+      },
+      {
+        "hash": "44f9b30d894b3614242708629cf6da42d3d34003b4a0d4c35333cda64c962fd6c07906ac12124bd9524244583cd3eeb4b891bd2dad10d137fdcb93121140d9d2",
+        "id": "do_a_barrel_roll",
+        "name": "Do a Barrel Roll",
+        "origin": "server",
+        "role": "required",
+        "url": "https://cdn.modrinth.com/data/6FtRfnLg/versions/IcyPWWdE/do_a_barrel_roll-fabric-3.8.5%2B26.4.1.jar",
+        "version": "3.8.5"
       },
       {
         "hash": "6939aea85bd6d643737c1b301359e8db23e561f8d76e225ff3e7d5673cbdcf52d5c6e16c9866a516203eef77685aed28d19ac172cab640022ab3bad017ce640c",
@@ -75,6 +93,15 @@
         "version": "26.4.3+fabric"
       },
       {
+        "hash": "1809a439b8958c1a2c0d47a4804c2e36e8942bc59bf38780b9ed7709b92aea72e3542d6d29e824dd5f9e62f3b927f5d778d306ee71cad77cd8cefc31604ce6fc",
+        "id": "jei",
+        "name": "Just Enough Items",
+        "origin": "server",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/91ezNmj9/jei-26.4.1-fabric-32.5.0.18.jar",
+        "version": "32.5.0.18"
+      },
+      {
         "hash": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a",
         "id": "lithium",
         "name": "Lithium",
@@ -82,6 +109,15 @@
         "role": "default",
         "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar",
         "version": "0.27.1+mc26.4"
+      },
+      {
+        "hash": "9d6cb5097bddbc1c3e42ffd252fdffb27a0e7ecbfac5dca84c8be9cc606eed937ed6ceafef8af27db702afc8b0384c0ba91a22b34a3db59af89589f3e2874fa1",
+        "id": "mezz_config",
+        "name": "MezzConfig",
+        "origin": "server",
+        "role": "default",
+        "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/KqcEYBc0/mezz_config-26.4.1-fabric-0.7.6.jar",
+        "version": "0.7.6"
       },
       {
         "hash": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
@@ -129,7 +165,7 @@
         "version": "2.17.2+mc26.4"
       }
     ],
-    "revision": 11
+    "revision": 12
   },
-  "signature": "3f8ce6e3132fc3570c302ab0e565e81cdf6cd097b7281c43d5bb0a696ccd0137b99a1424aa95462500627934669e7f6890474a9a5ff8064e51a40d92f2aab105"
+  "signature": "8f21521e655c5e91175ebb9475cd1ecaaf38f79a2e34ed7197e21560f1c38796f0da9ca7e0c1a1b2cc12fb186cfb1ba5ce875b5e99c46e3b56bc4f3ac9217403"
 }
